@@ -1,4 +1,5 @@
 Esto es un footer
 
-Para mayor información
+## Para mayor información
+
 [Escríbame aquí](Contact)
